@@ -65,7 +65,7 @@ const tackCost = Math.max(rawTackCost, 100);
     let tph = parseFloat(el.tphRate.value);
     let rate = parseFloat(el.manualRate.value);
     const preset = {
-        little: { tph: 75, rate: 850 },
+        little: { tph: 75, rate: 925 },
         big: { tph: 100, rate: 1450 }
     }[el.paverType.value];
     if (!tph || tph <= 0) {
