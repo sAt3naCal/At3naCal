@@ -33,7 +33,7 @@ function validate(field, min, fallback) {
 }
 function updatePaverRate() {
     const presets = {
-        little: { tph: 75, rate: 850 },
+        little: { tph: 75, rate: 925 },
         big: { tph: 100, rate: 1450 }
     };
     const current = presets[el.paverType.value];
